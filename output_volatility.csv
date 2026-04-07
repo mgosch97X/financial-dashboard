@@ -1,0 +1,11 @@
+ticker,sector,avg_daily_return_pct,annualized_return_pct,trading_days
+GS,Finance,0.1498,37.74,750
+JPM,Finance,0.1369,34.49,750
+AAPL,Technology,0.1191,30.01,750
+MSFT,Technology,0.1085,27.35,750
+XOM,Energy,0.0409,10.31,750
+JNJ,Healthcare,0.038,9.57,750
+KO,Consumer,0.0306,7.72,750
+CVX,Energy,0.0089,2.25,750
+PG,Consumer,0.0087,2.18,750
+PFE,Healthcare,-0.061,-15.37,750
